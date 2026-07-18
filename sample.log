@@ -1,0 +1,10 @@
+2026-07-15 12:00:01 INFO User lowset logged in from 192.168.1.10
+2026-07-15 12:00:05 WARNING High CPU usage detected
+2026-07-15 12:00:10 ERROR Database connection failed
+2026-07-15 12:00:15 INFO User admin logged out
+2026-07-15 12:00:20 ERROR Failed password for root from 45.33.12.10
+2026-07-15 12:00:22 ERROR Failed password for root from 45.33.12.10
+2026-07-15 12:00:24 ERROR Failed password for root from 45.33.12.10
+2026-07-15 12:00:26 ERROR Failed password for root from 45.33.12.10
+2026-07-15 12:00:28 ERROR Failed password for root from 45.33.12.10
+2026-07-15 12:00:35 INFO Accepted password for lowset from 192.168.1.10

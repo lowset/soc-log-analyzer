@@ -1,0 +1,4 @@
+2026-07-18 14:10:01 WARNING 203.0.113.20 GET /search?q=%27+OR+1%3D1+-- HTTP/1.1
+2026-07-18 14:10:06 ERROR 198.51.100.42 GET /profile?name=%3Cscript%3Ealert(1)%3C%2Fscript%3E HTTP/1.1
+2026-07-18 14:10:11 WARNING 192.0.2.55 GET /download?file=../../../../etc/passwd HTTP/1.1
+2026-07-18 14:10:16 INFO 192.0.2.80 GET /index.html HTTP/1.1
